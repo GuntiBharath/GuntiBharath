@@ -30,5 +30,4 @@ Built and deployed a web application that used MySQL to manage dynamic content. 
 ## Certification and training
 
 - **Oracle Certified Professional, Java SE 17 Developer** · March 2026
-- **Data Analytics Job Simulation** · Deloitte via Forage · August 2025
 - **Full Stack Web Development Internship** · Edunet Foundation and IBM SkillsBuild · August 2025
