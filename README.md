@@ -1,7 +1,6 @@
 <img width="913" height="652" alt="image" src="https://github.com/user-attachments/assets/008a6d17-0fbd-4bda-8629-57c7563d9ddb" />
 <p align="center">
-  <img src="profile.svg" alt="Gunti Bharath Mani Kumar, final-year CSE student at SRM University AP, graduating 2027. Skills: Python, Java, SQL, C++, C, JavaScript, PHP, HTML, CSS, MySQL, NLTK, spaCy, Git." width="100%">
-</p>
+ 
 
 ## 🚀 Selected projects
 
